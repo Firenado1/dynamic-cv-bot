@@ -1,0 +1,86 @@
+{
+  "name": "Emmanuel Fakehinde",
+  "title": "Telecommunication Engineer",
+  "location": "Ijebu Ode, Nigeria",
+  "email": "emmanuelfakehinde.i@gmail.com",
+  "links": {
+    "LinkedIn": "linkedin.com/in/fakehinde-emmanuel",
+    "GitHub": "github.com/firenado1"
+  },
+  "summary": "Electrical and Electronics Engineer with a master’s degree in Telecommunication Engineering and a strong foundation in telecommunications, networking, transmission systems, and ICT. Analytical, adaptable, and eager to apply engineering knowledge to solve real-world challenges. Committed to continuous learning through research and professional certifications, equipped with strong teamwork, communication, and problem-solving skills.",
+  "skills": [
+    "Microsoft Word",
+    "PowerPoint",
+    "Excel",
+    "Visio",
+    "Python",
+    "HTML/CSS",
+    "JavaScript",
+    "Matlab",
+    "Latex",
+    "Linux",
+    "VS Code",
+    "Overleaf",
+    "GitHub"
+  ],
+  "experience": [
+    {
+      "role": "Specialist Base Station Subsystem and Transmission Engineer",
+      "company": "Globacom Limited",
+      "start": "2025-08",
+      "end": "2025-11",
+      "bullets": [
+        "Managed installation, configuration, and maintenance of transmission links (microwave, fiber, and IP-based backhaul).",
+        "Ensured high availability of transmission network through proactive monitoring and fault resolution using software like (Huawei Weblct) for Huawei Network Equipment.",
+        "Operations and maintenance of BSS Equipments providing first level corrective maintenance activities to provide network availability of 99.99%.",
+        "Supported drive tests and post-implementation analysis to verify coverage and capacity improvements using software like (G-NetTrack)."
+      ]
+    },
+    {
+      "role": "Farm Manager/ Department Head",
+      "company": "His Grace Aquaculture Farm",
+      "start": "2022-05",
+      "end": "2025-07",
+      "bullets": [
+        "Optimized the farm’s electrical infrastructure by installing an energy-efficient lighting and monitoring system, resulting in about 50% reduction in energy consumption.",
+        "Collaborated with cross-functional teams on the farm to develop successful farm procedure record-keeping and execute preventive maintenance plans, achieving up to 40% reduction in electrical system downtime, fostering more operational time and increased fingerlings.",
+        "Implemented comprehensive safety protocols and procedures to ensure the well-being of the farm staff’s and the electrical systems.",
+        "Led fish water managemeent procedure to reduce ammonia to a non harmful amount and increase fish survival rate by almost 95%."
+      ]
+    },
+    {
+      "role": "Junior Engineer/ Intern",
+      "company": "Frigoglass Industries (Nig.) LTD (Crown Division)",
+      "start": "2018-03",
+      "end": "2018-10",
+      "bullets": [
+        "Assisted senior engineers in maintaining electrical systems for bottling machines, contributing to about 20% improvement in equipment efficiency and ensuring continuous production flow.",
+        "Collaborated with the engineering team to plan and execute preventive maintenance schedules, leading to a 30% reduction in equipment downtime and enhancing overall operational efficiency.",
+        "Gained practical experience with contactors and PLCs (Programmable Logic Controllers), directly applying technical skills to optimize machine operations and reduce production delays.",
+        "Conducted comprehensive safety audits and enforced electrical safety protocols, resulting in a 100% compliance rate and fostering a secure work environment."
+      ]
+    }
+  ],
+  "projects": [],
+  "education": [
+    {
+      "qualification": "Master of Science in Electrical / Electronics Engineering",
+      "institution": "University of Ibadan",
+      "year": "2024-06 to 2026-02"
+    },
+    {
+      "qualification": "Bachelor of Science in Electrical / Electronics Engineering, Second Class (Honours) Upper Division",
+      "institution": "Olabisi Onabanjo University",
+      "year": "2015-09 to 2019-08"
+    }
+  ],
+  "certifications": [
+    "Career Development and Industry Trends. What you need to succeed in Telecommunications (22nd August 2024)",
+    "Google Developer Groups Ibadan Bi-Weekly Classes, Frontend Web Development (React/Nestjs) Track (August 2024 – Present)"
+  ],
+  "_source": {
+    "file": "Fakehinde_Emmanuel_Resume.pdf",
+    "sha256": "cce9501072974781fea94ff87c933b2bd4216e9299d4901f6f573189a4588d77",
+    "note": "Made from your uploaded CV. Edit this file to fix anything; edits are kept until you upload a new CV file."
+  }
+}
